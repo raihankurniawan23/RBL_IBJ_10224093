@@ -24,8 +24,8 @@ from ultralytics import YOLO
 from deepface import DeepFace
 
 # --- 1. KONFIGURASI TOKEN & MODEL ---
-TOKEN_TELEGRAM = "9284389854:AAGIU4XhSeX03jYaMStZ0oKlO4RE01OaMj4"
-TOKEN_INFLUXDB = "5LZu80VgWVC-PL-zZWLhNySukQUeMXXbFQ1Kc67IGnVW6r3PFk8aZcCMFgl1h_yn3RmApLZs6ted6QbU3uENsA=="
+TOKEN_TELEGRAM = ""
+TOKEN_INFLUXDB = ""
 ORG = "RBL_Project"
 BUCKET = "data_meja"
 URL_INFLUX = "http://localhost:8086"
