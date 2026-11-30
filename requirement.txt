@@ -1,0 +1,7 @@
+flask
+influxdb-client
+pytelegrambotapi
+ultralytics
+opencv-python
+deepface
+tf-keras
